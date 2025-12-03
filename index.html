@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Styles Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1 class="logo">Alex Styles</h1>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to My Portfolio</h2>
+        <p>Designer • Developer • Creator</p>
+        <button class="open-modal">Learn More</button>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>Hello! I’m Alex Styles, a passionate web developer focused on creating modern, clean and responsive websites.</p>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>My Work</h2>
+
+        <div class="project-card" title="Hover to see more">
+            <h3>Project 1</h3>
+            <p>Responsive Web Design</p>
+        </div>
+
+        <div class="project-card" title="Hover to see more">
+            <h3>Project 2</h3>
+            <p>UI/UX Dashboard</p>
+        </div>
+
+        <div class="project-card" title="Hover to see more">
+            <h3>Project 3</h3>
+            <p>Interactive Website</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <p>Email: alexstyles@example.com</p>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal">
+        <div class="modal-content">
+            <span class="close">×</span>
+            <h2>About My Portfolio</h2>
+            <p>This website was designed with the help of Microsoft Copilot for styling, responsiveness, and UI enhancements.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2024 Alex Styles Portfolio</p>
+    </footer>
+
+    <script>
+        // Open Modal
+        document.querySelector(".open-modal").onclick = () => {
+            document.querySelector(".modal").style.display = "flex";
+        };
+
+        // Close Modal
+        document.querySelector(".close").onclick = () => {
+            document.querySelector(".modal").style.display = "none";
+        };
+    </script>
+
+</body>
+</html>
